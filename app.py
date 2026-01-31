@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 import datetime as dt
 
+# cambio realizado en rama julian-viz
 
 
 app = dash.Dash(
